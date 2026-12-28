@@ -1,0 +1,6 @@
+{
+  "name": "Shadow Escape",
+  "description": "A dark atmospheric ninja platformer where you evade hunting shadow creatures and reach the Golden Orb to restore light to the world.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

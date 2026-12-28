@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Shadow Escape</string>
+    <string name="title_english">SHADOW ESCAPE</string>
+    <string name="title_persian">فرار از سایه‌ها</string>
+    <string name="developer_credit">Created by Moein</string>
+    <string name="action_play">PLAY</string>
+    <string name="action_continue">CONTINUE</string>
+    <string name="action_new_game">NEW GAME</string>
+    <string name="action_settings">SETTINGS</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_checkpoint">CHECKPOINT</string>
+    <string name="action_main_menu">MAIN MENU</string>
+    <string name="action_play_again">PLAY AGAIN</string>
+    <string name="action_close">CLOSE</string>
+    <string name="paused_title">PAUSED</string>
+    <string name="game_over_title">CONSUMED BY SHADOWS</string>
+    <string name="ending_line_1">THE DARKNESS HAS ENDED</string>
+    <string name="ending_line_2">YOU ARE FREE</string>
+    <string name="settings_music">Music Volume</string>
+    <string name="settings_sfx">Sound Effects</string>
+    <string name="settings_vibration">Haptics</string>
+    <string name="settings_hints">Control Labels</string>
+    <string name="settings_reset_progress">Reset Saved Progress</string>
+    <string name="status_hidden">HIDDEN</string>
+    <string name="status_detected">HUNTED!</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_move_left">Move left</string>
+    <string name="cd_move_right">Move right</string>
+    <string name="cd_jump">Jump</string>
+    <string name="cd_hide">Hide</string>
+    <string name="cd_climb_up">Climb up</string>
+    <string name="cd_climb_down">Climb down</string>
+    <string name="cd_lives">Remaining lives</string>
+    <string name="cd_coins">Collected coins</string>
+    <string name="cd_relics">Hidden relics</string>
+</resources>

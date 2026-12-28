@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Shadow Escape</string>
+    <string name="title_english">SHADOW ESCAPE</string>
+    <string name="title_persian">فرار از سایه‌ها</string>
+    <string name="developer_credit">ساخته شده توسط معین</string>
+    <string name="action_start">شروع بازی</string>
+    <string name="action_stages">انتخاب مرحله</string>
+    <string name="action_settings">تنظیمات</string>
+    <string name="action_achievements">دستاوردها</string>
+    <string name="action_exit">خروج</string>
+    <string name="ending_line_1">«تاریکی به پایان رسید»</string>
+    <string name="ending_line_2">«تو آزاد شدی»</string>
+</resources>
